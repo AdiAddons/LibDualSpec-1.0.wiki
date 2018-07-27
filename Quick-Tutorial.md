@@ -1,4 +1,4 @@
-# Quick Tutorial
+# LibDualSpec-1.0
 
 ## Profile support
 
